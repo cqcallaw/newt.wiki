@@ -1,7 +1,8 @@
 0. Build from source
 1. Variables & Initialization
-2. Record types
+2. Record types: Cartesian coordinates
 3. With
-4. Functions
+4. Sum type: General coordinate type (Cartesian OR polar)
 5. Maybe types
-6. Linked Lists
+6. Functions
+7. Linked Lists
