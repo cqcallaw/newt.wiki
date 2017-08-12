@@ -9,7 +9,7 @@
     * allow inferred return types?
 * I/O classes must be defensively designed to handle escaping references to closed files/de-allocated resources
 * resource requires statefulness, i.e objects?
-** function that returns stream state object?
+    * function that returns stream state object?
 
 ```
 using := (resource:__, handler:(__) -> errors) -> errors {
